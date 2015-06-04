@@ -1,4 +1,4 @@
-Bold stuff is what should be added.
+Bold stuff with an arrow (→) is what should be added.
 
 # Major search engines
 
@@ -19,8 +19,8 @@ Bold stuff is what should be added.
 
 # OS packages
 
-* **[Windows Store](http://apps.microsoft.com/windows) (note: GUIDs in addition to package names)**
-* **various Apple Stores (note: IDs in addition to package names)**
+* **→ [Windows Store](http://apps.microsoft.com/windows) (note: GUIDs in addition to package names)**
+* **→ various Apple Stores (note: IDs in addition to package names)**
 * [Macports](https://macports.org) – they don't really have package pages
 * [Ubuntu](http://packages.ubuntu.com) – OS versions in URLs
 * [Arch Linux](https://archlinux.org/packages) – architecture and repository name in URLs
@@ -28,4 +28,4 @@ Bold stuff is what should be added.
 
 # Addons
 
-* **[Vim Scripts](http://www.vim.org/scripts)**
+* **→ [Vim Scripts](http://www.vim.org/scripts) (note: IDs instead of names)**
