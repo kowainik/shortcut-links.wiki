@@ -29,3 +29,24 @@ Stuff with an arrow (→) is what should be added.
 # Addons
 
 * → [Vim Scripts](http://www.vim.org/scripts) (note: IDs instead of names)
+
+# GHC extensions
+
+(all of these should be added somehow? but most of these aren't in the manual?)
+
+* UnliftedFFITypes
+* ParallelArrays
+* NPlusKPatterns/NoNPlusKPatterns
+* TraditionalRecordSyntax/NoTraditionalRecordSyntax
+* DoRec
+* MonoPatBinds
+* GHCForeignImportPrim
+* DoAndIfThenElse
+* NondecreasingIndentation
+
+it's also not clear what to do with “No-” variants of all extensions
+
+# other stuff
+
+* GHC flags
+* official sites, perhaps? like, “Amazon” unambiguously leads to <http://amazon.com>
