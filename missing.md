@@ -50,6 +50,5 @@ it's also not clear what to do with “No-” variants of all extensions
 
 * GHC flags (and all other flags of all programs... yeah)
 * official sites, perhaps? like, “Amazon” unambiguously leads to <http://amazon.com>
-* social networks (vk.com, fb.com)
 * Skype/Telegram/etc
 * Forvo / dictionaries / urbandictionary / Wiktionary
