@@ -28,8 +28,6 @@ Stuff with an arrow (→) is what should be added.
 
 # Addons
 
-* → [Vim Scripts](http://www.vim.org/scripts) (note: IDs instead of names)
-
 # GHC extensions
 
 (all of these should be added somehow? but most of these aren't in the manual?)
